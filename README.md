@@ -288,7 +288,9 @@ The application provides:
 
 \- Multiple analytical views within one integrated dashboard.
 
+## Live Dashboard
 
+[Open the deployed Streamlit Dashboard](https://elevanceskills-data-analytics-internship-59wzmf3vtpotxeadcjq3z.streamlit.app/)
 
 \## Project Structure
 
